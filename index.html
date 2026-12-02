@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>lb → kg</title>
+  <meta name="description" content="A slick Pound to Kilogram converter" />
+  <link rel="stylesheet" href="src/style.css" />
+</head>
+<body>
+  <main class="card">
+    <header>
+      <h1>lb <span aria-hidden="true">⇄</span> kg</h1>
+      <p class="sub">Type in either box. Converts as you type.</p>
+    </header>
+
+    <div class="fields">
+      <label class="field">
+        <span class="unit">Pounds</span>
+        <input id="lb" inputmode="decimal" autocomplete="off" placeholder="0" aria-label="Pounds" autofocus />
+        <span class="suffix">lb</span>
+      </label>
+
+      <button id="swap" class="swap" type="button" title="Swap values" aria-label="Swap values">⇅</button>
+
+      <label class="field">
+        <span class="unit">Kilograms</span>
+        <input id="kg" inputmode="decimal" autocomplete="off" placeholder="0" aria-label="Kilograms" />
+        <span class="suffix">kg</span>
+      </label>
+    </div>
+
+    <p id="error" class="error" role="status" aria-live="polite"></p>
+
+    <div class="controls">
+      <label>Decimals
+        <select id="digits">
+          <option>0</option><option>1</option><option selected>2</option><option>3</option><option>4</option>
+        </select>
+      </label>
+      <button id="copy" type="button">Copy result</button>
+    </div>
+
+    <ul class="presets" aria-label="Quick values">
+      <li><button type="button" data-lb="1">1 lb</button></li>
+      <li><button type="button" data-lb="10">10 lb</button></li>
+      <li><button type="button" data-lb="45">45 lb</button></li>
+      <li><button type="button" data-lb="150">150 lb</button></li>
+      <li><button type="button" data-lb="225">225 lb</button></li>
+    </ul>
+
+    <footer>1 lb = 0.45359237 kg (exact)</footer>
+  </main>
+
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>

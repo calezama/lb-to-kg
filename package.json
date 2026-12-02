@@ -1,0 +1,11 @@
+{
+  "name": "lb-to-kg",
+  "version": "1.0.0",
+  "description": "A slick Pound to Kilogram converter",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test",
+    "start": "npx --yes serve@14.2.4 ."
+  }
+}
